@@ -1,5 +1,7 @@
 # Erdős Problem #699 — Verified Partial Results in Lean 4
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-14-000063.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000063)
+
 Self-contained Lean 4 + Mathlib formalization and companion manuscript (`paper/main.tex`, `paper/main.pdf`) establishing **15 partial theorems and structural reductions** toward **Erdős Problem #699** (Erdős and Szekeres 1978; Guy, *Unsolved Problems in Number Theory*, B31).
 
 > **Scope:** This repository does **not** resolve Erdős Problem #699 in full. Bounded small-$i$ interior cases (such as $i = 3$ with $128 \mid n$, $3 \nmid n$, or $96 \mid n$ strict three-bucket splits, and general bounded $i \ge 4$ outside the sub-power, Farey, and linear-ratio regimes) remain open.
